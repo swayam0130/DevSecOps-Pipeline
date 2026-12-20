@@ -1,6 +1,6 @@
 # S3 bucket for artifacts
 resource "aws_s3_bucket" "artifact_bucket" {
-  bucket = "devops2025-artifacts-subhojeet123-0713"
+  bucket        = "devops2025-artifacts-subhojeet123-0713"
   force_destroy = true
 }
 
@@ -54,10 +54,10 @@ resource "aws_codebuild_project" "devops_build" {
   }
 
   environment {
-    compute_type                = "BUILD_GENERAL1_SMALL"
-    image                       = "aws/codebuild/standard:5.0"
-    type                        = "LINUX_CONTAINER"
-    privileged_mode             = true
+    compute_type    = "BUILD_GENERAL1_SMALL"
+    image           = "aws/codebuild/standard:5.0"
+    type            = "LINUX_CONTAINER"
+    privileged_mode = true
   }
 
   source {
