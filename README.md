@@ -1,4 +1,4 @@
-# 🚀 DevOps-Masters-2025: CI/CD Pipeline with Terraform & GitHub Actions
+# 🚀 DevSecOps-Pipeline: CI/CD Pipeline with Terraform & GitHub Actions
 
 This project implements a fully automated **DevSecOps pipeline** using **Terraform**, **GitHub Actions**, and AWS services like **CodePipeline**, **CodeBuild**, **CodeDeploy**, and **S3**. Security scanning tools like `tfsec` and `Trivy` are integrated for infrastructure and container scanning. The infrastructure is defined as code (IaC) and deployed using CI/CD best practices.
 
