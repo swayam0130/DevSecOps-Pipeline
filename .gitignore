@@ -1,0 +1,23 @@
+# Local environment
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+credentials
+credentials.*
+db-creds.json
+
+# Terraform local data and state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Local plans
+*.tfplan
+tfplan
